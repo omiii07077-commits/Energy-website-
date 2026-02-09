@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>⚡ Futuristic Energy Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+  <h1>⚡ FUTURISTIC ENERGY TRACKER</h1>
+  <p>Track your home energy in futuristic way</p>
+</div>
+
+<div class="card">
+  <h2>Add Appliance</h2>
+  <input type="text" id="name" placeholder="Appliance Name">
+  <input type="number" id="watt" placeholder="Power (Watt)">
+  <input type="number" id="hours" placeholder="Hours per day">
+  <input type="number" id="days" placeholder="Days">
+  <button onclick="calculateEnergy()">Calculate</button>
+  <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
